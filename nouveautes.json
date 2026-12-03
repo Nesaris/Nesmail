@@ -1,5 +1,12 @@
 [
   {
+    "version": "2.5.2",
+    "date": "2026-12-04",
+    "points": [
+      "Image : paquets du système remis au niveau du jour de la publication (faille haute de zlib corrigée) ; la version affichée suit désormais package.json (elle indiquait encore 2.4.0)."
+    ]
+  },
+  {
     "version": "2.5.1",
     "date": "2026-11-27",
     "points": [
