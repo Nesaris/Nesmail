@@ -3,7 +3,7 @@
   "manifestVersion": 1,
   "id": "nesmail",
   "name": "Nesmail",
-  "version": "2.5.2",
+  "version": "2.6.0",
   "description": "Boîte d'arrivée des alertes : relève les boîtes IMAP, fait de chaque alerte un ticket par service et urgence, répond depuis la bonne adresse.",
   "icon": "mail",
   "repository": "https://github.com/Nesaris/Nesmail",
@@ -70,7 +70,7 @@
       "key": "IMAGE_TAG",
       "label": "Version de l'image",
       "type": "string",
-      "default": "2.5.2",
+      "default": "2.6.0",
       "help": "Étiquette de l'image. Absente du registre, le Hub la construit ici depuis le dépôt (tag v2.5.1)."
     },
     {
@@ -203,6 +203,14 @@
       "type": "string",
       "default": "",
       "advanced": true
+    },
+    {
+      "key": "SOCLE_SUPPORT",
+      "label": "Formulaire pour signaler un problème",
+      "type": "string",
+      "default": "",
+      "advanced": true,
+      "help": "Une adresse https:// : la page Sécurité de chaque compte y renvoie, avec le nom et la version du service. Vide : le Hub pose le sien (Réglages → Signalement), sinon aucun lien."
     },
     {
       "key": "NESMAIL_ENVOIS_MINUTE",
