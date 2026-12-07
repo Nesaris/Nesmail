@@ -602,3 +602,7 @@ Aucun contrôle ne change de statut ; aucun changement de comportement du servic
 
 - 2.4.1 : nouveau logo (icône, favicon, en-tête) ; les PNG et l'ICO sont produits sans bloc de métadonnées (`IHDR`, `IDAT`, `IEND` seulement, relu).
 - 2.4.2 : image de base Node 24.22.3, épinglée par empreinte ; la 24.22.1 portait sept failles hautes corrigées (CVE-2026-123863, -123864, -123865, -123866, -123872, -123874, -126051), relevées par le crible de l'image ; la 2.4.1 n'a donc pas été publiée.
+
+## Suivi du 2026-12-07 (2.7.1) : icônes PNG
+
+Aucun contrôle ne change de statut. Deux images statiques ajoutées (`public/icone-180.png`, `public/icone-512.png`), servies sans session comme l’icône SVG ; générées depuis le tracé du logo, sans métadonnées.
