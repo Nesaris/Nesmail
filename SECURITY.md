@@ -614,3 +614,7 @@ Aucun contrôle ne change de statut. Socle 4411ead embarqué (de 515df04) : la p
 ## Suivi du 2026-12-20 (2.8.1) : gamme Studio et image de base
 
 Aucun contrôle ne change de statut. Socle f261f82 embarqué (de 4411ead) : la feuille `soma.css` reçoit les règles de la gamme Studio, déjà servies par le Hub, et le socle sert la police Hanken Grotesk (SIL OFL 1.1, licence jointe) depuis son dossier `polices/`, même origine ; aucun script, police ou image tiers, la politique de contenu est inchangée. Aucune route, aucune donnée, aucune sortie réseau. Le Compose annonce la gamme au Hub par une ligne de commentaire (`# hub-gammes: studio`) : un Hub 0.36.9 ou plus envoie alors `studio` dans `SOCLE_THEME`, un Hub plus ancien l'ignore et envoie SOMA comme avant ; la valeur reste validée par le socle contre sa liste fermée. Le crible de l’image (grype, seuil « haute », failles corrigées seulement) refusait Node 24.22.3 : l’image part désormais de `node:24.24.0-bookworm-slim`, toujours épinglée par l’empreinte de son index multi-architecture ; crible rejoué ici : aucune faille. Contrôles rejoués : essais du service et du socle ; empreintes du socle vérifiées ; identité et fuseau du commit (CodexX64, UTC, aucune mention d’outil) ; liste d’anonymat sur le diff.
+
+## 2.8.2 · Service update notices
+
+Only the configured Hub can send an update notice. A signed-in administrator can read it. Notices expire after three minutes without renewal. The link opens the Hub for confirmation and contains no credentials.

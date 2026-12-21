@@ -1132,12 +1132,18 @@ if ($('apiBase')) $('apiBase').value = location.origin + '/api';
 
 appliquerTheme();
 const marque = h('img', { src: '/mark.png', alt: '', width: '18', height: '18', class: 'marque-porte' });
+import { updateNotice } from '/socle/updates.js';
 const etat = await porte({ api: socle, service: 'Nesmail', marque, sousTitre: 'arrivée des alertes et suivi des tickets' });
+const updates = etat.session.compte.role === 'admin' ? updateNotice('/api/compte/update', etat.session.compte.identifiant) : null;
 const role = etat.session.compte.role;
 // Ce que le rôle ne permet pas n'est pas proposé ; le serveur le refuserait.
 document.body.dataset.role = role;
 document.querySelectorAll('[data-admin]').forEach(el => { if (role !== 'admin') el.remove(); });
 document.querySelectorAll('[data-membre]').forEach(el => { if (role === 'lecture') el.remove(); });
 $('app').classList.remove('hidden');
+if (updates) {
+  document.querySelector('main.stage').prepend(updates.bar);
+  $('p-prefs').prepend(updates.settings);
+}
 await refresh();
 startClock();
