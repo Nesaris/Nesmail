@@ -618,3 +618,7 @@ Aucun contrôle ne change de statut. Socle f261f82 embarqué (de 4411ead) : la f
 ## 2.8.2 · Service update notices
 
 Only the configured Hub can send an update notice. A signed-in administrator can read it. Notices expire after three minutes without renewal. The link opens the Hub for confirmation and contains no credentials.
+
+## 2.9.0 · Security flaw notices
+
+The Hub notice can now also carry the known flaws of the running version, with or without an update: identifier, severity, score, and whether the offered update fixes them. Same channel and same rules: only the configured Hub can send it, only a signed-in administrator can read it, and it expires after three minutes without renewal. At most twenty entries are accepted, each field is checked against a strict format, a notice that does not fit is refused whole, and everything is displayed as text. The body limit of that single route goes from 2 to 4 KB.
